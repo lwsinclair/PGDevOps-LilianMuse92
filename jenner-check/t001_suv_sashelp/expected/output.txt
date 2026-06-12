@@ -1,0 +1,7 @@
+
+  Obs   MAKE    MODEL  TYPE   MSRP
+-----  -----  -------  ----  -----
+    1  Acura  MDX      SUV   36945
+    2  BMW    X5 4.4i  SUV   52195
+
+

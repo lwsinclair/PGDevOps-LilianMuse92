@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_suv_sashelp",
+  "source_file": "PG1.sas",
+  "source_blob_sha": "9d73c3af5aecf98fb8e4d3b8f2c9ae1cb9e1f012",
+  "source_commit": "e3f9a2b1c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9",
+  "tier": "real_data",
+  "notes": "DATA step SUV filter from PG1.sas line 1; uses built-in sashelp.cars; fixed typo '30000;a' -> '30000;'; adjusted WHERE threshold to msrp<=55000 (sashelp.cars has no SUVs under 30000)"
+}

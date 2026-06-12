@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sort_class",
+  "source_file": "PG1.sas",
+  "source_blob_sha": "9d73c3af5aecf98fb8e4d3b8f2c9ae1cb9e1f012",
+  "source_commit": "e3f9a2b1c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9",
+  "tier": "real_data",
+  "notes": "date format + sort from PG1.sas lines 7-26; pg1.class_birthdate substituted with inline DATALINES (19 rows matching column shape); WHERE Birthdate >= '01sep2005'd filters to 18 students born Sept 2005 or later"
+}

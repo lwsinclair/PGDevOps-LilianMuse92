@@ -1,0 +1,31 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA class_birthdate
+
+NOTE: Processing inline DATALINES (19 lines)
+
+NOTE: Read 19 rows from DATALINES.
+NOTE: Wrote class_birthdate (19 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA class_bd
+
+
+NOTE: Read 19 rows from class_birthdate.
+NOTE: Wrote class_bd (18 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=class_bd
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 18 rows from class_bd.
+NOTE: Wrote class_bd_srt (18 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=class_bd_srt
+
+NOTE: PROC PRINT completed: 18 observations printed, 5 variables
+
